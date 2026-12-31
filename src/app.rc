@@ -1,0 +1,7 @@
+// 图标资源：由 windres 编译成 app_res.o 链接进 exe。
+// 图标文件由 tools/gen_icon.cpp 生成（assets/*.ico，多尺寸 16–256）。
+#define IDI_APP        101
+#define IDI_APP_HIDDEN 102
+
+IDI_APP        ICON "assets\\TaskbarManager.ico"
+IDI_APP_HIDDEN ICON "assets\\TaskbarManager-hidden.ico"

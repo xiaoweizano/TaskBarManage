@@ -1,0 +1,9 @@
+# Build artifacts
+*.exe
+*.obj
+*.o
+*.res
+dist/
+
+# Tool local state
+.impeccable/
